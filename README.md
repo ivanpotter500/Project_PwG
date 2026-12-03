@@ -1,7 +1,7 @@
 # Project_PwG
 Pliki i potrzebna informacja dla danego projektu 
 
-#DOKUMENTACJA
+#DOKUMENTACJA<br>
 <b>Podzial dokumentacji projektu:</b><br>
 -Dokumentacja techniczna (najbardziej potrzebna dla tego projektu)<br>
 -Dokumentacja administracyjna i konfiguracyjna<br>
