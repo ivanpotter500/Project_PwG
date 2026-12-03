@@ -1,0 +1,51 @@
+zgłoszenie.py
+
+Dokumentacja bledow aplikacji konsolowej:
+
+1.Linijka nr 7 - blad statecznego licznika (nie zwieksza zmiennej klasowej licznik, tylko tworza nowa zmienna lokalna dla kazdego pojedynczego obiektu)
+
+czyli inaczej jezeli nie poprawic ten blad, to kazde ogloszone zgloszenie bedzie
+        mialo dokladnie ten sam numer: numer = 1, a nie tak jak powinno bylo byc w zalozeniu
+
+        co bedzie zmieniono: bedzie dodano odwolanie sie do nazwy klasy w nastepny sposob:
+        Zgloszenia.licznik += 1, a nastepnie zostanie przypisany:
+        self.numer = Zgloszenia.licznik
+
+2.Linijka nr 30 - bledny format daty, przy sortowaniu tekstowym '05-01-2027' zostanie uznany jako za starsze (mniejsze) niz '10-12-2026', poniewaz Python porównuje napisy znak po znaku od lewej strony ('0' jest przed '1'). 
+
+ponadto brakuje godziny i minuty, przez co zgłoszenia z tego samego dnia nie posortują się chronologicznie.
+
+3.Linijka nr 37 - #napisanie polskiego znaku w slowie 'zamkniete', co moze spowodowac bledy w dzialaniu aplikacji konsolowej, czyli warunek blokujacy przejscie ze stanu zamknietego do nowego nigdy nie zadziala, ponieważ 
+self.status moze przyjac to slowa wylacznie z brakiem tego ogona!
+
+4.Linijka nr 43 - musi byc zwracalny obiekt typu string
+
+5.Linijka nr 4 - w zadaniu jest napisane ze musi byc nazwa jako Zgloszenie!
+
+6.Linijka nr 28 - blad w nazewnictwie zmiennej priorytet -> piorytet
+
+Jak to będzie wygladac po poprawie
+Blad 1 -> licznik = 0
+          class Zgloszenie:
+            def __init__(self,imie:str)…
+           -> Zgloszenie.licznik += 1
+              self.numer = Zgloszenie.licznik
+
+Blad 2 -> class Zgloszenia:
+                . . .
+
+Blad 3 -> poprawienie na 'zamkniecie'
+
+Blad 4 -> return f"Zgloszenie nr: {self.numer}\n" \
+       f"Data zgloszenia: {self.data_zgloszenia}\n" \
+        f"Imie i nazwisko: {self.imie} {self.nazwisko}\n" \
+        f"Numer sali: {self.sala}\n" \
+        f"Numer stanowiska: {self.stanowisko}\n" \
+        f"Kategoria: {self.kategoria}\n" \
+        f"Opis: {self.opis}\n" \
+        f"Priorytet: {self.priorytet}\n" \
+        f"Status: {self.status}\n"
+
+Blad 5 -> poprawienie na Zgloszenia
+
+Blad 6 -> poprawienie na 'priorytet'
