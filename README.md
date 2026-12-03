@@ -22,6 +22,13 @@ Pliki i potrzebna informacja dla danego projektu
 - Stosowanie zasady Docs as Code dla części technicznej: Trzymaj dokumentację techniczną w repozytorium kodu (np. w plikach Markdown obok kodu źródłowego), aby programiści aktualizowali ją przy każdej zmianie w funkcji.
 - Pisz językiem korzyści i akcji:  W instrukcjach dla serwisantów unikaj żargonu IT. Zamiast „Zainicjuj obiekt protokołu w bazie”, napisz „Kliknij przycisk Zakończ zlecenie, aby wygenerować protokół dla klienta”.
 - Używaj wizualizacji: Jeden prosty schemat blokowy (np. stworzony w Mermaid.js, Miro lub Draw.io) wyjaśnia obieg zgłoszenia szybciej niż trzy strony tekstu.
-- Wersjonuj zmiany (Changelog): Prowadź przejrzystą listę nowości po każdej aktualizacji oprogramowania, aby użytkownicy wiedzieli, co zmieniło się w interfejsie.
+- Wersjonuj zmiany (Changelog): Prowadź przejrzystą listę nowości po każdej aktualizacji oprogramowania, aby użytkownicy wiedzieli, co zmieniło się w interfejsie.<br>
+
+|Narzedzie| Do czego jest najlepsze? |
+| :--- | :--- |
+| Confluence / Notion | Wewnętrzna baza wiedzy, specyfikacje wymagań, diagramy procesów |
+| Swagger / Postman| Interaktywna dokumentacja API dla programistów i integratorów |
+| GitBook / Docusaurus | Publiczne centrum pomocy (Help Center) dla klientów i serwisantów |
+| Draw.io / Mermaid.js | Tworzenie schematów obiegu zgłoszeń i architektury bazy danych |
 
 
