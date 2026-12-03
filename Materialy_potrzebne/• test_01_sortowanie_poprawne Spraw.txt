@@ -1,0 +1,7 @@
+• test_01_sortowanie_poprawne: Sprawdza, czy sortuj_zgloszenia poprawnie układa zgłoszenia malejąco według priorytetu (priorytet 5 przed 2), a przy takim samym priorytecie — rosnąco według daty (zgłoszenie z 9:00 przed tym z 11:00).
+• test_02_sortowanie_lista_pusta: Sprawdza przypadek brzegowy — czy funkcja sortująca nie wywoła błędu, gdy dostanie pustą listę [], i czy zwróci [].
+• test_03_sortowanie_lista_jednoelementowa: Sprawdza drugi przypadek brzegowy — czy dla listy zawierającej tylko 1 zgłoszenie funkcja zadziała poprawnie i zwróci je bez zmian.
+• test_04_niedozwolona_zmiana_statusu: Sprawdza blokadę w klasie Zgloszenie — czy próba zmiany statusu ze stanu "zamknięte" z powrotem na "nowe" zostanie odrzucona błędem ValueError.
+• test_05_walidacja_imie_nazwisko_poprawne: Sprawdza, czy funkcja waliduj_imie_nazwisko przepuszcza (True) prawidłowo wpisane dane (zwykłe imię i nazwisko, dwa imiona, nazwisko dwuczłonowe z myślnikiem oraz polskie znaki).
+• test_06_walidacja_imie_nazwisko_male_litery: Sprawdza, czy funkcja odrzuca (False) dane, w których imię lub nazwisko zaczyna się małą literą (np. "jan kowalski" lub "Jan kowalski").
+• test_07_walidacja_imie_nazwisko_puste_lub_niepelne: Sprawdza, czy funkcja odrzuca (False) puste pole, same spacje lub wpisanie tylko samego imienia bez nazwiska (np. "Jan").
