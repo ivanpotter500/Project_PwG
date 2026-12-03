@@ -3,9 +3,9 @@ Pliki i potrzebna informacja dla danego projektu
 
 #DOKUMENTACJA
 <b>Podzial dokumentacji projektu:</b><br>
--Dokumentacja techniczna (najbardziej potrzebna dla tego projektu)
--Dokumentacja administracyjna i konfiguracyjna
--Dokumentacja uzytkownika
+-Dokumentacja techniczna (najbardziej potrzebna dla tego projektu)<br>
+-Dokumentacja administracyjna i konfiguracyjna<br>
+-Dokumentacja uzytkownika<br>
 <b>Kluczowe elementy, ktore musza sie w niej znalesz:</b><br>
 - Diagram przepływu statusów (State Machine). Jasny schemat pokazujący, jakie statusy może mieć zgłoszenie (np. Nowe -> Przydzielone -> W drodze -> W trakcie naprawy -> Oczekuje na części -> Zakończone) oraz kto i pod jakim warunkiem może je zmienić.
 - Macierz ról i uprawnień. Tabela określająca, co wolno poszczególnym użytkownikom (np. klient widzi tylko swoje zgłoszenia, serwisant widzi tylko przypisane zadania, dyspozytor może je przepisywać, a administrator usuwać).
