@@ -34,9 +34,9 @@ Pliki i potrzebna informacja dla danego projektu
 # STRUKTURA PROJEKTU <br>
 zgloszenia/<br>
 ├── zgloszenie.py <b>#klasa</b><br>
-├── algorytmy.py  <b>#sortowanie</b><br>
+├── algorytmy.py  <b>#sortowanie</b>
 |                 <b>#statystyki</b><br>
-├── walidacja.py  <b>#sprawdzanie</b><br>
+├── walidacja.py  <b>#sprawdzanie</b>
 |                 <b>#danych</b><br>
 ├── gui.py        <b># okno tkinter</b><br> 
 ├── main_konsola.py <b>#część I</b><br> 
