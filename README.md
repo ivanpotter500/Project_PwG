@@ -11,7 +11,7 @@ Pliki i potrzebna informacja dla danego projektu
 - Macierz ról i uprawnień. Tabela określająca, co wolno poszczególnym użytkownikom (np. klient widzi tylko swoje zgłoszenia, serwisant widzi tylko przypisane zadania, dyspozytor może je przepisywać, a administrator usuwać).
 - Słownik pojęć i reguł biznesowych. Jednoznaczne definicje, np. czym różni się Incydent od Przeglądu okresowego, jak system liczy czas SLA (czy zatrzymuje zegar w weekendy lub gdy zgłoszenie ma status Oczekuje na odpowiedź klienta).
 - Opis integracji zewnętrznych. Instrukcje połączenia systemu z programami księgowo-magazynowymi (ERP – np. pobieranie stanów części zamiennych i wystawianie faktur), bramkami SMS, mapami GPS czy centralami telefonicznymi.
-- Scenariusze wyjątków i błędów. Co się dzieje, gdy serwisant w terenie straci zasięg internetu (tryb offline w aplikacji mobilnej) lub gdy klient odpowie na zamknięte już zgłoszenie.
+- Scenariusze wyjątków i błędów. Co się dzieje, gdy serwisant w terenie straci zasięg internetu (tryb offline w aplikacji mobilnej) lub gdy klient odpowie na zamknięte już zgłoszenie.<br>
 <b>Dobre praktyki pisania i utrzymania dokumentacji</b><br>
 -Stosowanie zasady Docs as Code dla części technicznej: Trzymaj dokumentację techniczną w repozytorium kodu (np. w plikach Markdown obok kodu źródłowego), aby programiści aktualizowali ją przy każdej zmianie w funkcji.
 -Pisz językiem korzyści i akcji:  W instrukcjach dla serwisantów unikaj żargonu IT. Zamiast „Zainicjuj obiekt protokołu w bazie”, napisz „Kliknij przycisk Zakończ zlecenie, aby wygenerować protokół dla klienta”.
