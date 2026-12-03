@@ -1,7 +1,7 @@
 # Project_PwG
 Pliki i potrzebna informacja dla danego projektu 
 
-#DOKUMENTACJA<br>
+# DOKUMENTACJA<br>
 
 <b>Podzial dokumentacji projektu:</b><br>
 
