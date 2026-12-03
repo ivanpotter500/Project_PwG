@@ -31,16 +31,16 @@ Pliki i potrzebna informacja dla danego projektu
 | GitBook / Docusaurus | Publiczne centrum pomocy (Help Center) dla klientów i serwisantów |
 | Draw.io / Mermaid.js | Tworzenie schematów obiegu zgłoszeń i architektury bazy danych |
 
-# STRUKTURA PROJEKTU 
-zgloszenia/ 
-├── zgloszenie.py <b>#klasa</b>
-├── algorytmy.py  <b>#sortowanie</b>
-|                 <b>#statystyki</b>
-├── walidacja.py  <b>#sprawdzanie</b>
-|                 <b>#danych</b>
-├── gui.py        <b># okno tkinter</b> 
-├── main_konsola.py <b>#część I</b> 
-├── test_projekt.py <b>#testy</b> 
+# STRUKTURA PROJEKTU <br>
+zgloszenia/<br>
+├── zgloszenie.py <b>#klasa</b><br>
+├── algorytmy.py  <b>#sortowanie</b><br>
+|                 <b>#statystyki</b><br>
+├── walidacja.py  <b>#sprawdzanie</b><br>
+|                 <b>#danych</b><br>
+├── gui.py        <b># okno tkinter</b><br> 
+├── main_konsola.py <b>#część I</b><br> 
+├── test_projekt.py <b>#testy</b><br> 
 └── README.txt <b>#ustalenia</b>
 
 
